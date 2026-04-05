@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="si">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Co-op Bank/EDB - Careers</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header id="main-header">
+        <div class="container nav-container">
+            <div class="logo" style="display: flex; align-items: center; gap: 10px; cursor: pointer;">
+                <!-- Smart Fallback: Attempts to load logo.png, falls back to styled text if not found -->
+                <div style="display: flex; align-items: center;">
+                    <img src="logo.png" alt="EDB Bank" style="height: 50px; width: auto;"
+                        onerror="this.style.display='none'; document.getElementById('header-text-logo').style.display='flex'">
+                    <div id="header-text-logo" style="display: none; align-items: center; gap: 8px;">
+                        <img src="icon.png" alt="Bank Icon" style="height: 28px; width: auto;"
+                            onerror="this.style.display='none'; document.getElementById('h-icon').style.display='inline-block'">
+                        <i id="h-icon" class="fas fa-university"
+                            style="display: none; color: var(--deep-maroon); font-size: 1.8rem;"></i>
+                        <span
+                            style="font-weight: 800; color: var(--deep-maroon); font-size: 1.6rem; letter-spacing: 1px;">EDB</span>
+                        <span
+                            style="font-weight: 700; color: #202020; font-size: 1.6rem; letter-spacing: 1px;">BANK</span>
+                    </div>
+                </div>
+                <span class="coop-badge"
+                    style="color: var(--text-gray); font-size: 1.1rem; font-weight: 600; padding-left: 5px;">CO-OP
+                    Bank</span>
+            </div>
+            <button class="mobile-toggle" id="mobile-toggle"><i class="fas fa-bars"></i></button>
+            <nav id="nav-links">
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#careers">Join With Us</a></li>
+                    <li><a href="#apply">Apply Online</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container hero-content">
+            <h1 class="hero-title">Go Beyond Boundaries With Banking Career</h1>
+            <p class="hero-subtitle">Join the youngest and most powerful bank in Sri Lanka.</p>
+            <a href="#careers" class="btn btn-primary">Find Your Role</a>
+        </div>
+    </section>
+
+    <!-- About Us Page/Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title text-center">About Us</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="icon-box"><i class="fas fa-eye"></i></div>
+                    <h3>Our Vision</h3>
+                    <p>"Go Beyond Boundaries With Banking Career." We strive to transcend limits and redefine modern
+                        banking in Sri Lanka.</p>
+                </div>
+                <div class="about-card">
+                    <div class="icon-box"><i class="fas fa-bolt"></i></div>
+                    <h3>Our Identity</h3>
+                    <p>We are proudly recognized as the youngest and most powerful bank in Sri Lanka, standing at the
+                        forefront of financial innovation.</p>
+                </div>
+                <div class="about-card">
+                    <div class="icon-box"><i class="fas fa-chart-line"></i></div>
+                    <h3>Core Message</h3>
+                    <p>We focus on your career growth, fast-tracking your future goals, and empowering ambitious young
+                        professionals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join With Us (Careers) Section -->
+    <section id="careers" class="careers section bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Join With Us</h2>
+
+            <div class="careers-content">
+                <div class="roles-section">
+                    <h3>Available Positions</h3>
+                    <p>We are actively seeking talented individuals for the following roles:</p>
+                    <ul class="roles-list">
+                        <li><i class="fas fa-check-circle"></i> Branch Manager</li>
+                        <li><i class="fas fa-check-circle"></i> Assistant Manager</li>
+                        <li><i class="fas fa-check-circle"></i> Bank Development Officer</li>
+                        <li><i class="fas fa-check-circle"></i> Marketing Officer</li>
+                        <li><i class="fas fa-check-circle"></i> HR Assistant</li>
+                        <li><i class="fas fa-check-circle"></i> Marketing Executive</li>
+                        <li><i class="fas fa-check-circle"></i> Assistant Marketing Executive</li>
+                        <li><i class="fas fa-check-circle"></i> Recovery Officer</li>
+                    </ul>
+                    <div class="mt-20">
+                        <a href="#apply" class="btn btn-primary btn-pulse"><i class="fas fa-paper-plane"
+                                style="margin-right: 8px;"></i> Apply Now</a>
+                    </div>
+                </div>
+
+                <div class="requirements-section">
+                    <h3>Applicant Requirements</h3>
+                    <div class="req-box">
+                        <ul class="req-list">
+                            <li><strong><i class="fas fa-user-clock"></i> Age:</strong> 18-35 Years.</li>
+                            <li><strong><i class="fas fa-graduation-cap"></i> Education:</strong> Minimum G.C.E. O/L and
+                                A/L sitting.</li>
+                            <li><strong><i class="fas fa-briefcase"></i> Experience:</strong> Minimum 1 year in Sales,
+                                Marketing, or CRM.</li>
+                            <li><strong><i class="fas fa-cogs"></i> Skills:</strong> Strong CRM, Teamwork, Team
+                                Handling, and Task Management.</li>
+                            <li class="advantage"><strong><i class="fas fa-star"></i> Advantage:</strong> Academic or
+                                Professional qualifications in Sales or Marketing.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Apply Online Section -->
+    <section id="apply" class="apply section">
+        <div class="container">
+            <div class="form-wrapper">
+                <h2 class="section-title text-center">Apply Online</h2>
+                <div class="google-form-embed" style="text-align: center;">
+                    <p style="margin-bottom: 20px;">Please complete the secure application securely via Google Forms
+                        below. <br>
+                        If the embedded form doesn't load or asks you to sign in, <a
+                            href="https://docs.google.com/forms/d/e/1FAIpQLSe0yetbOyP1xjeFYv2P80eXuNLOo__C3n6oTJ4Wm4TsVUCZ5A/viewform?usp=header"
+                            target="_blank"
+                            style="color: var(--primary-color); font-weight: 600; text-decoration: underline;">click
+                            here to apply in a new tab</a>.</p>
+
+                    <iframe
+                        src="https://docs.google.com/forms/d/e/1FAIpQLSe0yetbOyP1xjeFYv2P80eXuNLOo__C3n6oTJ4Wm4TsVUCZ5A/viewform?embedded=true"
+                        width="100%" height="350" frameborder="0" marginheight="0" marginwidth="0"
+                        style="border: none; border-radius: 8px; background: white;">Loading…</iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location section bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Our Location</h2>
+            <div class="map-container"
+                style="border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); border: 4px solid var(--white);">
+                <iframe
+                    src="https://maps.google.com/maps?q=5.944855020845214,80.55244978514426&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                    width="100%" height="400" frameborder="0" style="border:0;" allowfullscreen=""
+                    loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo"
+                    style="margin-bottom: 20px; background: var(--white); display: inline-flex; align-items: center; gap: 15px; padding: 12px 20px; border-radius: 8px;">
+                    <div style="display: flex; align-items: center;">
+                        <img src="logo.png" alt="EDB Bank Logo" style="height: 65px; width: auto;"
+                            onerror="this.style.display='none'; document.getElementById('footer-text-logo').style.display='flex'">
+                        <div id="footer-text-logo" style="display: none; align-items: center; gap: 10px;">
+                            <img src="icon.png" alt="Bank Icon" style="height: 32px; width: auto;"
+                                onerror="this.style.display='none'; document.getElementById('f-icon').style.display='inline-block'">
+                            <i id="f-icon" class="fas fa-university"
+                                style="display: none; color: var(--deep-maroon); font-size: 2rem;"></i>
+                            <span
+                                style="font-weight: 800; color: var(--deep-maroon); font-size: 1.8rem; letter-spacing: 1px;">EDB</span>
+                            <span
+                                style="font-weight: 700; color: #202020; font-size: 1.8rem; letter-spacing: 1px;">BANK</span>
+                        </div>
+                    </div>
+                    <span class="coop-badge"
+                        style="color: var(--text-gray); font-size: 1.3rem; font-weight: 600; padding-left: 5px;">CO-OP
+                        Bank </span>
+                </div>
+                <p>Empowering professionals in Sri Lanka.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#careers">Available Positions</a></li>
+                    <li><a href="#apply">Apply Online</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p><i class="fas fa-envelope"></i> pehohrdepartment@gmail.com</p>
+                <p><i class="fas fa-phone"></i> +94 11 000 0000</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Co-op Bank/PDB. All rights reserved. | <a href="#">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
